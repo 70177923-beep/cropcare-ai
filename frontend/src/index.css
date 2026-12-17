@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+
+  html[lang="ur"] {
+    font-family: "Noto Nastaliq Urdu", "Noto Sans Arabic", serif;
+  }
+
+  html[lang="ur"] body {
+    line-height: 2.05;
+  }
+
+  html[lang="ur"] h1,
+  html[lang="ur"] h2,
+  html[lang="ur"] h3,
+  html[lang="ur"] h4 {
+    line-height: 1.95;
+  }
+
+  html[lang="ur"] p,
+  html[lang="ur"] a,
+  html[lang="ur"] label,
+  html[lang="ur"] li {
+    line-height: 1.95;
+  }
+
+  html[lang="ur"] input,
+  html[lang="ur"] select,
+  html[lang="ur"] textarea,
+  html[lang="ur"] button {
+    line-height: 1.85;
+  }
+
+  select::picker-icon {
+    display: none;
+  }
+
+  body {
+    @apply bg-stone-50 text-stone-900;
+  }
+}

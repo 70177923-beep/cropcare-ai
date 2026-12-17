@@ -1,0 +1,323 @@
+import type { TranslationDictionary } from "./types";
+
+export const en: TranslationDictionary = {
+  meta: {
+    brandName: "CropCare AI",
+    brandTagline: "Smart Crop Guidance for Pakistani Farmers",
+    languageLabel: "Language",
+    switchToLanguage: "اردو",
+  },
+  nav: {
+    home: "Home",
+    dashboard: "Dashboard",
+    guides: "Crop Guides",
+    detect: "Detect Disease",
+    history: "Scan History",
+    login: "Log In",
+    signup: "Create Account",
+    logout: "Log Out",
+    loggingOut: "Logging out...",
+    openMenu: "Open navigation menu",
+    closeMenu: "Close navigation menu",
+  },
+  common: {
+    loading: "Loading...",
+    optional: "Optional",
+    required: "Required",
+    email: "Email Address",
+    password: "Password",
+    confirmPassword: "Confirm Password",
+    fullName: "Full Name",
+    province: "Province / Region",
+    preferredLanguage: "Preferred Language",
+    english: "English",
+    urdu: "اردو (Urdu)",
+    notSet: "Not set",
+    phaseBadge: "Phase 4 • AI Disease Detection Active",
+    configMissingTitle: "Supabase Credentials Required",
+    configMissingBody:
+      "Authentication cannot connect until you add your Supabase project URL and anon public key to frontend/.env.",
+    configMissingKeysHint:
+      "Required keys in frontend/.env: VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY (never add service-role or Gemini keys here).",
+  },
+  provinces: {
+    selectPlaceholder: "Select province",
+    punjab: "Punjab",
+    sindh: "Sindh",
+    kpk: "Khyber Pakhtunkhwa",
+    balochistan: "Balochistan",
+    gilgitBaltistan: "Gilgit-Baltistan",
+    azadKashmir: "Azad Jammu & Kashmir",
+    islamabad: "Islamabad Capital Territory",
+  },
+  landing: {
+    badge: "Built for Farmers Across Pakistan",
+    heroTitle: "Protect Your Crops With Practical Guidance in English & Urdu",
+    heroSubtitle:
+      "CropCare AI brings crop disease detection, tailored farming guidance, scan records, and crop manuals for wheat, rice, cotton, and tomato into one simple mobile-first platform.",
+    primaryCtaLoggedOut: "Create Free Farmer Account",
+    secondaryCtaLoggedOut: "Log In to Dashboard",
+    primaryCtaLoggedIn: "Open Farmer Dashboard",
+    trustNote: "Designed for mobile phones • Full Urdu (RTL) and English (LTR) support",
+    cropsLabel: "Priority Pakistani Crops",
+    cropsList: "Wheat (گندم) • Rice (چاول) • Cotton (کپاس) • Tomato (ٹماٹر)",
+    featuresHeading: "Everything a Farmer Needs in One Workspace",
+    featuresSubheading:
+      "Clean, field-ready tools organized around real Pakistani growing seasons (Rabi & Kharif).",
+    features: {
+      detectionTitle: "AI Crop Disease Detection",
+      detectionDesc:
+        "Upload a clear plant or leaf photo to identify visible symptoms, severity, and practical treatment options (coming in Phase 4).",
+      assistantTitle: "AI Farming Assistant",
+      assistantDesc:
+        "Ask agronomy questions in Urdu or English about sowing windows, irrigation, fertilizer timing, and pest control (coming in Phase 5).",
+      guidesTitle: "Pakistani Crop Guides",
+      guidesDesc:
+        "Step-by-step manuals for wheat, rice, cotton, and tomato covering soil prep, varieties, and regional pests (coming in Phase 3).",
+      historyTitle: "Private Scan History",
+      historyDesc:
+        "Keep your farm's photo scans and diagnoses organized securely by crop, severity, and date under your own account.",
+    },
+    howItWorksHeading: "Simple 3-Step Workflow",
+    howItWorksSubheading: "Built for fast everyday use in the field.",
+    steps: {
+      step1Title: "1. Create Your Farmer Profile",
+      step1Desc:
+        "Sign up with your email, choose English or Urdu, and select your region in Pakistan.",
+      step2Title: "2. Access Your Dashboard",
+      step2Desc:
+        "Manage your farm workspace, review crop guides, and track upcoming field activities.",
+      step3Title: "3. Scan & Consult AI",
+      step3Desc:
+        "Upload crop photos and consult the AI farming assistant once AI modules are enabled in Phases 3–5.",
+    },
+    bottomCtaTitle: "Ready to Set Up Your Farm Workspace?",
+    bottomCtaDesc:
+      "Create your CropCare AI account today and switch between Urdu and English anytime.",
+  },
+  auth: {
+    loginTitle: "Welcome Back",
+    loginSubtitle: "Sign in to access your CropCare AI farmer dashboard.",
+    loginButton: "Log In",
+    loggingIn: "Signing in...",
+    noAccountPrompt: "New to CropCare AI?",
+    goToSignup: "Create a farmer account",
+    signupTitle: "Create Your Farmer Account",
+    signupSubtitle:
+      "Register with your email to save your language preference, region, and future crop scans.",
+    signupButton: "Create Account",
+    signingUp: "Creating account...",
+    hasAccountPrompt: "Already have an account?",
+    goToLogin: "Log in instead",
+    emailPlaceholder: "farmer@example.com",
+    passwordPlaceholder: "Enter at least 8 characters",
+    confirmPasswordPlaceholder: "Re-enter your password",
+    fullNamePlaceholder: "e.g., Muhammad Aslam",
+    signupSuccessConfirmEmail:
+      "Your account was created! Please check your email inbox and confirm your address before logging in.",
+    validation: {
+      fullNameRequired: "Please enter your full name.",
+      emailRequired: "Please enter your email address.",
+      emailInvalid: "Please enter a valid email address.",
+      passwordRequired: "Please enter your password.",
+      passwordTooShort: "Password must be at least 8 characters long.",
+      confirmPasswordMismatch: "Passwords do not match.",
+    },
+    errors: {
+      supabaseNotConfigured:
+        "Supabase credentials are missing. Configure VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY in frontend/.env first.",
+      invalidCredentials: "Incorrect email or password. Please check and try again.",
+      emailNotConfirmed:
+        "Your email is not confirmed yet. Please verify it using the link sent to your inbox.",
+      userAlreadyRegistered:
+        "An account with this email already exists. Try logging in instead.",
+      weakPassword: "Password is too weak. Please choose at least 8 characters.",
+      rateLimited: "Too many attempts. Please wait a minute and try again.",
+      networkError: "Unable to reach the authentication service. Check your internet connection.",
+      generic: "Authentication failed. Please try again.",
+    },
+  },
+  dashboard: {
+    welcomePrefix: "Assalam-o-Alaikum,",
+    defaultFarmerName: "Farmer",
+    subtitle:
+      "Your CropCare AI workspace is active. Your session is securely protected with Supabase Authentication.",
+    accountStatusLabel: "Account Status",
+    accountVerified: "Authenticated",
+    sessionActive: "Persistent session active",
+    profileCardTitle: "Farmer Profile Summary",
+    profileCardDesc: "Details associated with your authenticated account.",
+    emailLabel: "Email",
+    provinceLabel: "Province / Region",
+    languageLabel: "Interface Language",
+    stats: {
+      totalScansLabel: "Saved Crop Scans",
+      totalScansValue: "0",
+      totalScansHint: "Scan uploads will be enabled in Phase 4",
+      cropsTrackedLabel: "Supported Core Crops",
+      cropsTrackedValue: "4",
+      cropsTrackedHint: "Wheat, Rice, Cotton & Tomato",
+      assistantLabel: "AI Assistant",
+      assistantValue: "Phase 5",
+      assistantHint: "Gemini integration scheduled for Phases 4–5",
+    },
+    guidesSectionHeading: "Crop Guides for Pakistani Farmers",
+    guidesSectionSubheading:
+      "Select a crop below for sowing windows, growth stages, water and soil care, and disease/pest prevention.",
+    viewAllGuides: "All Crop Guides",
+    readGuide: "Read Guide",
+    tipsHeading: "Practical Field Care Reminders",
+    tipsSubheading: "Safe, everyday habits that protect yield across Rabi and Kharif seasons.",
+    tips: {
+      tip1Title: "Scout Leaves Early Morning",
+      tip1Desc:
+        "Inspect both upper and lower leaf surfaces weekly to catch rust, aphids, or whiteflies before they spread.",
+      tip2Title: "Verify Before Spraying",
+      tip2Desc:
+        "Do not mix random chemicals or copy unverified recipes. Confirm symptoms with local extension officers first.",
+      tip3Title: "Manage Water & Drainage",
+      tip3Desc:
+        "Irrigate at critical growth stages and drain standing rainwater promptly to prevent root suffocation.",
+    },
+    modulesHeading: "Crop Care & AI Workspace Modules",
+    modulesSubheading:
+      "Crop Guides, AI Crop Disease Detection, and Scan History are active now. AI Farming Assistant connects in Phase 5.",
+    comingNextBadge: "Scheduled Next",
+    readyBadge: "Active",
+    modules: {
+      guidesTitle: "Crop Guides (Wheat, Rice, Cotton, Tomato)",
+      guidesDesc:
+        "Bilingual sowing windows, fertilizer schedules, irrigation, and pest prevention guides (Active).",
+      detectTitle: "AI Crop Disease Detection",
+      detectDesc:
+        "Upload plant photos for preliminary Gemini Vision screening and preventive guidance.",
+      historyTitle: "Scan History",
+      historyDesc:
+        "View and filter past crop scans stored privately under your authenticated account.",
+      assistantTitle: "AI Farming Assistant",
+      assistantDesc:
+        "Real-time Urdu & English agronomy consultations linked to your crops and scans (Phase 5).",
+    },
+    nextStepsTitle: "Phase 4 Active — Responsible AI Screening",
+    nextStepsBody:
+      "Disease detection sends images securely to FastAPI and Google Gemini without mock AI fallback. Always treat AI results as preliminary and consult your local Agriculture Extension Office for serious field issues.",
+  },
+  guides: {
+    indexTitle: "Pakistani Crop Guides",
+    indexSubtitle:
+      "Practical, region-aware growing, irrigation, and disease awareness manuals for Wheat, Rice, Cotton, and Tomato.",
+    backToDashboard: "Back to Dashboard",
+    backToHome: "Back to Home",
+    allGuides: "All Crop Guides",
+    readFullGuide: "Open Full Guide",
+    sowingWindowLabel: "Sowing Window",
+    soilTypeLabel: "Recommended Soil",
+    climateLabel: "Climate Focus",
+    introHeading: "Introduction & Growing Requirements",
+    growthStagesHeading: "Basic Growth Stages",
+    waterAndSoilHeading: "General Water & Soil Care",
+    waterCareTitle: "Water & Irrigation Care",
+    soilCareTitle: "Soil & Nutrient Care",
+    diseasesHeading: "Common Disease & Pest Awareness",
+    diseasesSubheading:
+      "Recognize visible warning signs early and prioritize preventive field hygiene.",
+    diseaseBadge: "Disease",
+    pestBadge: "Pest",
+    symptomsLabel: "Visible Symptoms",
+    preventionLabel: "Prevention & Field Hygiene",
+    safeStepsHeading: "General Safe Next Steps",
+    consultExpertHeading: "When to Consult a Local Agricultural Expert",
+    disclaimerTitle: "Responsible Agronomy Guidance",
+    disclaimerBody:
+      "This guide provides general educational awareness and preventive care. It does not replace a site inspection or prescribe chemical dosages. Always consult your local Agriculture Extension Office or certified agronomist before applying crop protection chemicals.",
+    otherCropsHeading: "Explore Other Crop Guides",
+  },
+  detect: {
+    title: "AI Crop Disease Detection",
+    subtitle:
+      "Upload or capture a clear photo of an affected leaf, stem, or plant for preliminary AI screening.",
+    preliminaryBannerTitle: "Preliminary Visual Screening Only",
+    preliminaryBannerBody:
+      "AI screening cannot guarantee 100% accuracy and does not replace an agronomist or lab test. Always verify serious symptoms with your local Agriculture Extension Office before applying chemicals.",
+    uploadTitle: "Upload Plant Image",
+    dropzonePrompt: "Drag and drop a plant photo here, or choose an option below",
+    dropzoneHint: "Supported formats: JPEG, PNG, WebP • Max 10 MB (large images are compressed automatically)",
+    chooseFileButton: "Choose Image",
+    takePhotoButton: "Take Photo (Camera)",
+    removeImageButton: "Remove Image",
+    fileSizeLabel: "Prepared size",
+    compressedLabel: "Compressed from",
+    cropHintLabel: "Crop Type",
+    cropHintPlaceholder: "Auto-detect / Not specified",
+    cropOptions: {
+      wheat: "Wheat (گندم)",
+      rice: "Rice (چاول)",
+      cotton: "Cotton (کپاس)",
+      tomato: "Tomato (ٹماٹر)",
+      other: "Other Crop",
+    },
+    notesLabel: "Field Symptoms / Notes",
+    notesPlaceholder:
+      "Optional: e.g., yellow stripes started 4 days ago after rain, lower leaves affected...",
+    analyzeButton: "Analyze Crop Image",
+    analyzingButton: "Analyzing with Gemini AI...",
+    tipsTitle: "Tips for Accurate Screening",
+    tips: [
+      "Take the photo in bright natural daylight without harsh shadows.",
+      "Focus closely on the symptomatic leaf, stem, or fruit rather than distant rows.",
+      "Avoid blurry movement and keep one main plant symptom in frame.",
+    ],
+    errors: {
+      noImage: "Please select or capture a crop image before analyzing.",
+      invalidType: "Unsupported file type. Please choose a JPEG, PNG, or WebP image.",
+      tooLarge: "File exceeds the 10 MB upload limit even after compression.",
+      sessionExpired: "Your login session has expired. Please log in again.",
+    },
+  },
+  scans: {
+    resultTitle: "Preliminary Scan Report",
+    backToDashboard: "Back to Dashboard",
+    scanAnother: "Scan Another Crop",
+    viewHistory: "View Scan History",
+    deleteScan: "Delete Scan",
+    deletingScan: "Deleting...",
+    deleteConfirm: "Are you sure you want to permanently delete this scan record and image?",
+    cropLabel: "Identified Crop",
+    possibleDiseaseLabel: "Possible Condition",
+    severityLabel: "Estimated Severity",
+    confidenceLabel: "Preliminary Confidence",
+    confidenceSuffix: "(estimate, never 100%)",
+    uploadedAtLabel: "Scanned On",
+    notesLabel: "Your Notes",
+    symptomsHeading: "Observed Symptoms",
+    preventionHeading: "Prevention & Field Hygiene",
+    nextStepsHeading: "Recommended Safe Next Steps",
+    uncertaintyTitle: "Image Clarity or Identification Uncertainty",
+    noItemsListed: "No specific items noted.",
+    imageUnavailable: "Image preview unavailable",
+    severities: {
+      healthy: "Healthy",
+      mild: "Mild",
+      moderate: "Moderate",
+      severe: "Severe",
+      unknown: "Uncertain / Unknown",
+    },
+    historyTitle: "Scan History",
+    historySubtitle:
+      "Private crop scan reports and plant photos saved securely under your farmer account.",
+    searchPlaceholder: "Search by crop or condition...",
+    filterAllSeverities: "All Severities",
+    newScanButton: "New Disease Scan",
+    emptyTitle: "No Crop Scans Yet",
+    emptyBody:
+      "Upload your first plant or leaf photo to receive preliminary AI screening and save it here.",
+    noMatchesBody: "No scans match your current search or severity filter.",
+    viewResultButton: "View Full Report",
+    scanNotFound: "Scan record not found or you do not have access to it.",
+  },
+  footer: {
+    description:
+      "CropCare AI — Bilingual agricultural assistance platform designed for Pakistani farmers.",
+    copyright: "© 2026 CropCare AI. All rights reserved.",
+  },
+};

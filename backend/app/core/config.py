@@ -38,7 +38,11 @@ class Settings(BaseSettings):
     @property
     def cors_origins_list(self) -> list[str]:
         """Return normalized CORS origin list from comma-separated settings."""
-        return [origin.strip() for origin in self.cors_origins.split(",") if origin.strip()]
+        return [
+            origin.strip().rstrip("/")
+            for origin in self.cors_origins.split(",")
+            if origin.strip().rstrip("/")
+        ]
 
     @property
     def is_supabase_configured(self) -> bool:

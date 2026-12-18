@@ -39,6 +39,16 @@ def create_app() -> FastAPI:
             content={"detail": "Internal server error while processing the request."},
         )
 
+    @application.get("/", tags=["Health"])
+    async def root() -> dict[str, str]:
+        """Provide basic service metadata for root URL checks."""
+        return {
+            "status": "ok",
+            "service": settings.app_name,
+            "version": settings.app_version,
+            "health": "/health",
+        }
+
     @application.get("/health", response_model=HealthResponse, tags=["Health"])
     async def health_check() -> HealthResponse:
         """Verify that the backend service is running."""
